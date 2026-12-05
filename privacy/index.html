@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Tozi Cabin Games</title>
+<meta name="description" content="Privacy at Tozi Cabin Games, and what our posting tool does with the Instagram and YouTube APIs.">
+<link rel="canonical" href="https://tozicabingames.com/privacy/">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- The studio's privacy page, 2026-12-05, words approved by Tim. Google's OAuth app (project tozi-cabin-social)
+     and YouTube's API audit point here; the posting tool is C:\coding\tozi-social. Each game keeps its own policy. -->
+<style>
+  @font-face { font-family: "Public Sans"; font-style: normal; font-weight: 100 900; font-display: swap;
+    src: url("/fonts/public-sans-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Bebas Neue"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url("/fonts/bebas-neue-latin.woff2") format("woff2"); }
+
+  :root { --bg: #0b0b0d; --ink: #e8e8ea; --body: #c3c3c8; --dim: #7a7a82; --rule: #1f1f25; --moon: #aebfce; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--body);
+    font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+
+  .studio { display: flex; justify-content: center; padding: 1.1rem 1rem; }
+  .studio a { display: flex; align-items: center; gap: 0.6rem; padding: 0.35rem 0.9rem 0.35rem 0.35rem; border-radius: 999px;
+    background: rgba(11, 11, 13, 0.72); box-shadow: 0 0 0 1px rgba(174, 191, 206, 0.16); text-decoration: none; }
+  .studio img { width: 36px; height: 36px; border-radius: 50%; display: block; }
+  .studio span { font-family: "Bebas Neue", Impact, sans-serif; font-size: 1.25rem; letter-spacing: 0.12em; color: var(--ink); line-height: 1; }
+  .studio small { font-family: "Public Sans", sans-serif; font-size: 0.55rem; font-weight: 600; letter-spacing: 0.36em; color: var(--moon); margin-left: 0.15rem; }
+
+  .wrap { max-width: 680px; margin: 0 auto; padding: 40px 20px 70px; }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); color: var(--ink); font-weight: 650; letter-spacing: -0.01em; margin: 0 0 28px; }
+  h2 { font-size: 0.74rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--dim); font-weight: 650; margin: 44px 0 14px; }
+  p { line-height: 1.65; margin: 0 0 14px; font-size: 1.04rem; }
+
+  footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--dim); }
+  footer a { color: var(--body); }
+</style>
+</head>
+<body>
+
+  <div class="studio"><a href="/"><img src="/img/tozi-mark.webp" alt=""><span>Tozi<small>CABIN GAMES</small></span></a></div>
+
+  <main class="wrap">
+    <h1>Privacy</h1>
+    <p>Tozi Cabin Games makes phone games. Each game's own privacy policy is on its store page.</p>
+
+    <h2>Our posting tool</h2>
+    <p>We use a small tool of our own to post videos of our games to our Instagram
+      (<a href="https://www.instagram.com/tozicabingames/">@tozicabingames</a>) and our YouTube channel.
+      It uses the Instagram API and the YouTube Data API only to upload videos and their words to our own
+      accounts, and to read how those posts are doing. It does not read, collect or store anything about anyone
+      else, including people who watch or comment. Its keys stay on our own computer and are never shared.</p>
+    <p>This tool's use of YouTube is subject to the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Questions</h2>
+    <p><a href="mailto:tozicabingames@gmail.com">tozicabingames@gmail.com</a></p>
+
+    <footer><a href="/">Tozi Cabin Games</a></footer>
+  </main>
+
+</body>
+</html>
