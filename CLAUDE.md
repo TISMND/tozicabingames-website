@@ -9,7 +9,8 @@ Syntherion banner is the app's title screen shot wide with its lettering hidden 
 server, puppeteer at 1600x720 @1.5, `#m-title .logo, .tap` hidden); Quiet World's is the reel's night
 globe widened onto black, a stopgap because its scene engine draws portrait only (720x1280). The
 screenshots are frames of the home loops. syntheriongame.com still shows the old desktop game, so nothing
-links there. A game with no page would be a `div.panel`.
+links there. The home page's one footer line links `privacy/` (2026-12-05): the studio's privacy page for its
+posting tool (tozi-social), which Google's OAuth app and YouTube's API audit point to, so keep both. A game with no page would be a `div.panel`.
 The press kit is `thirdparty/press/`, unlisted and `noindex`; its source is the game repo's
 `docs/press/thirdparty-kit/`.
 
